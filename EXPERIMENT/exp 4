@@ -1,0 +1,31 @@
+echo "===== MKDIR COMMAND ====="
+
+mkdir -p linux_lab
+mkdir -p linux_lab/documents
+mkdir -p linux_lab/projects
+
+echo "Directories created successfully!"
+
+echo ""
+echo "===== CAT COMMAND ====="
+
+cat > linux_lab/documents/sample.txt << 'EOF'
+Welcome to Kali Linux.
+This is my Linux practical session.
+I am learning Linux commands.
+EOF
+
+cat linux_lab/documents/sample.txt
+
+echo ""
+echo "===== LS COMMAND ====="
+
+echo "List of files and directories:"
+ls -l linux_lab
+
+echo ""
+echo "List of documents:"
+ls -l linux_lab/documents
+
+echo ""
+echo "===== LAB COMPLETED ====="
