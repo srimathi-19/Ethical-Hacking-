@@ -1,0 +1,33 @@
+echo "===== UPTIME COMMAND ====="
+
+uptime
+
+echo ""
+echo "===== DATE COMMAND ====="
+
+date
+
+echo ""
+echo "===== MV COMMAND ====="
+
+mkdir -p linux_lab
+
+echo "Creating a sample file..."
+echo "Welcome to Kali Linux Practical Session." > linux_lab/oldfile.txt
+
+echo ""
+echo "Before renaming:"
+ls -l linux_lab
+
+mv linux_lab/oldfile.txt linux_lab/newfile.txt
+
+echo ""
+echo "After renaming:"
+ls -l linux_lab
+
+echo ""
+echo "Displaying file content:"
+cat linux_lab/newfile.txt
+
+echo ""
+echo "===== LAB COMPLETED ====="
